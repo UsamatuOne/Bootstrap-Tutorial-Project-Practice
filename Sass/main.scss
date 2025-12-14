@@ -1,0 +1,18 @@
+// custom variable
+$primary: #C29938;
+$light: #c9b37e;
+
+// import the function and variable
+@import "../node_modules/bootstrap/scss/_fucntions";
+@import "../node_modules/bootstrap/scss/_variables";
+
+// custome theme
+$custom-theme-colors: (
+    "altlight": #f2ebfa,
+    "altdark": #522192
+);
+
+$theme-colors: map-merge($custom-theme-colors, $theme-colors);
+
+// import bootstrap
+@import '../node_modules/bootstrap/scss/bootstrap';
